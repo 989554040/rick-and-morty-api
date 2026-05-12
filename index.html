@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rick and Morty</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Rick and Morty</h1>
+
+  <input type="text" id="search" placeholder="Buscar personagem...">
+
+  <select id="statusFilter">
+    <option value="">Todos</option>
+    <option value="alive">Vivo</option>
+    <option value="dead">Morto</option>
+    <option value="unknown">Desconhecido</option>
+  </select>
+</header>
+
+<div id="login-box">
+  <h2>Login</h2>
+
+  <input type="text" id="user" placeholder="Usuário">
+
+  <input type="password" id="pass" placeholder="Senha">
+
+  <button id="loginBtn">Entrar</button>
+
+  <p id="login-msg"></p>
+</div>
+
+<main>
+  <section id="cards-container"></section>
+
+  <button id="loadMore">Carregar mais</button>
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
